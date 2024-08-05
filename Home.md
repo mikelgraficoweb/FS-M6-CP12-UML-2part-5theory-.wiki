@@ -2,13 +2,13 @@ Welcome to the m2CP6-UML-2part-5theory- wiki!
 
 responde estas preguntas de manera correcta:
 
-1.¿Qué significa UML?
+1. ¿Qué significa UML?
 
-2.¿Por qué usamos UML?
+2. ¿Por qué usamos UML?
 
-3.Nombra los diagramas estructurales, explica para que sirve cada uno y un breve ejemplo de cuando sería interesante utilizarlo
+3. Nombra los diagramas estructurales, explica para que sirve cada uno y un breve ejemplo de cuando sería interesante utilizarlo
 
-4.Nombra algunos diagramas de comportamiento. explica para que sirve cada uno y un breve ejemplo de cuando sería interesante utilizarlo
+4. Nombra algunos diagramas de comportamiento. explica para que sirve cada uno y un breve ejemplo de cuando sería interesante utilizarlo
 
-5.¿Qué es el enrutamiento RESTful?
+5. ¿Qué es el enrutamiento RESTful?
 
