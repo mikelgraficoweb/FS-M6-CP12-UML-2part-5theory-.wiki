@@ -1,4 +1,4 @@
-Welcome to the m2CP6-UML-2part-5theory- wiki!
+Welcome to the FS-M6-CP12-UML-2part-5theory- wiki!
 
 responde estas preguntas de manera correcta:
 
